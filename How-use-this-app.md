@@ -9,7 +9,7 @@ You must change the game settings.
 ![change foxhole settings](http://s5.picofile.com/file/8363465192/settingChange.PNG)
 
 # How use this
-- First download the app you can dowload latest version [here](https://github.com/irxeniac/FoxholeArtillery-Windows/releases)
+### - First download the app you can dowload latest version [here](https://github.com/irxeniac/FoxholeArtillery-Windows/releases)
 - Then open the software
 ![Foxhole Artillery pic](http://s4.picofile.com/file/8363465576/Software_pic.PNG)
 
