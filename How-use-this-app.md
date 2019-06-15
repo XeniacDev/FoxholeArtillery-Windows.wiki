@@ -1,4 +1,7 @@
 # Welcome to the Foxhole Artillery wiki!
+
+### if Windows defender blocks this app, dont worry! That's because this app dont have Microsoft Authenticode Code Signing
+
 To use this software on the game like overlay.
 You must change the game settings.
 
